@@ -4,7 +4,7 @@ Organization-wide GitHub profile and default community health files for [Macro E
 
 ## Purpose
 
-This is Macro Evidence's public special `.github` repository. It owns the organization profile README and supplies default community health files to repositories that do not define their own corresponding files.
+This is Macro Evidence's public special `.github` repository. It owns the organization profile README and supplies default community health files to repositories that do not define their own corresponding files. It must stay public, because GitHub does not use default files from a private repository.
 
 GitHub applies repository-local community health files before these defaults. Issue-template defaults have a stricter override rule: if a repository contains any files in its own `.github/ISSUE_TEMPLATE/` directory, GitHub does not use the default issue-template directory from this repository.
 
@@ -26,8 +26,6 @@ See GitHub's documentation on [default community health files](https://docs.gith
 | `.github/ISSUE_TEMPLATE/config.yml` | Default issue-template chooser configuration |
 | `.github/workflows/contributor-rights-coverage.yml` | Reusable contributor-rights coverage check used by covered repositories |
 | `.github/workflows/contributor-rights-coverage-caller.yml` | Caller workflow invoking the reusable contributor-rights coverage check for pull requests opened against `macro-evidence/.github` |
-
-This repository must remain public for GitHub to apply the supported defaults organization-wide.
 
 ## Ownership
 
