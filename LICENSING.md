@@ -1,16 +1,19 @@
 # .github repository licensing map
 
-The repository contains both public community-health content and executable organization automation.
+This repository contains community and profile content and executable automation. The table lists the original content of this repository.
 
-## Community and profile content
+| Content | License |
+| --- | --- |
+| Organization profile and community-health content: the profile README, contribution and security guidance, pull request template, issue forms, and Code of Conduct | CC BY-SA 4.0, see [`LICENSE`](LICENSE) |
+| First-party executable workflows and helper software in `.github/workflows/` | Apache License 2.0, see [`LICENSE-APACHE-2.0`](LICENSE-APACHE-2.0) |
 
-Unless a file-specific notice states otherwise, organization-profile and community-health content is licensed under **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)** as provided in [`LICENSE`](LICENSE).
+Content that the table does not list is under CC BY-SA 4.0. A file-specific notice overrides the table and this default.
 
-This includes the profile README, contribution/security guidance, pull-request and issue templates, and other non-executable participation content, subject to any embedded third-party material retaining its own applicable terms.
+## Third-party material
 
-## Executable automation
+Third-party material keeps its own license. The Code of Conduct is adapted from Contributor Covenant 3.0, which is licensed under CC BY-SA 4.0. The attribution is in the file.
 
-First-party executable GitHub Actions workflows and helper software in `.github/workflows/` are licensed under **Apache License 2.0**, whose text is provided in [`LICENSE-APACHE-2.0`](LICENSE-APACHE-2.0), unless a file-specific notice says otherwise.
+## Private records and rights
 
 This licensing map does not expose or license private contributor-agreement records, secrets, signatures, addresses, or other private legal-administration material because those records are not stored in this repository.
 
