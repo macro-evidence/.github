@@ -8,7 +8,7 @@ body:
       value: |
         Thanks for taking the time to report a problem. Search existing issues first to avoid duplicates.
 
-        If this may be a security vulnerability, do not file a public issue. Follow the affected repository's security policy; if it does not publish one, use the organization-wide [Security Policy](https://github.com/macro-evidence/.github/blob/main/SECURITY.md).
+        If this may be a security vulnerability, do not file a public issue. Follow the affected repository's security policy; if it does not publish one, use the organization-wide [Security Policy](https://macro-evidence.com/security).
 
   - type: textarea
     id: what-happened
@@ -65,5 +65,5 @@ body:
       options:
         - label: I searched the existing issues for a duplicate.
           required: true
-        - label: I agree to follow the [Code of Conduct](https://github.com/macro-evidence/.github/blob/main/CODE_OF_CONDUCT.md).
+        - label: I agree to follow the [Code of Conduct](https://macro-evidence.com/code-of-conduct).
           required: true

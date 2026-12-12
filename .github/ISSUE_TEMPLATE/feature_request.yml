@@ -47,5 +47,5 @@ body:
       options:
         - label: I searched the existing issues for a duplicate or closely related proposal.
           required: true
-        - label: I agree to follow the [Code of Conduct](https://github.com/macro-evidence/.github/blob/main/CODE_OF_CONDUCT.md).
+        - label: I agree to follow the [Code of Conduct](https://macro-evidence.com/code-of-conduct).
           required: true
