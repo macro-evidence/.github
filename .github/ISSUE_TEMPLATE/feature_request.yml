@@ -40,6 +40,42 @@ body:
     validations:
       required: false
 
+  - type: dropdown
+    id: attribution-consent
+    attributes:
+      label: Would you like to be credited for proposing this feature?
+      description: >-
+        Selecting Yes is your consent to publish the attribution you provide
+        below in this issue and, if the proposal is implemented, in the relevant commit.
+        A commit is part of the permanent public history of the repository.
+        You confirm that you are authorized to provide the supplied name
+        and email address. Select No to decline; this does not affect how
+        the proposal is considered.
+      options:
+        - "No"
+        - "Yes"
+      default: 0
+    validations:
+      required: true
+
+  - type: input
+    id: attribution-trailer
+    attributes:
+      label: Attribution trailer (if you selected Yes)
+      description: >-
+        If you selected Yes, enter one complete `Suggested-by` trailer. A
+        GitHub noreply address is recommended to avoid exposing your
+        personal email, for example `Suggested-by: Octocat
+        <12345678+octocat@users.noreply.github.com>`. The trailer is part
+        of this public issue. A non-noreply email address will be publicly
+        visible. If you selected No, leave this blank; no attribution will
+        be used. If you selected Yes but do not supply a usable trailer,
+        no attribution will be added. Maintainers may ask you to correct
+        a malformed trailer.
+      placeholder: "Suggested-by: Name <12345678+username@users.noreply.github.com>"
+    validations:
+      required: false
+
   - type: checkboxes
     id: checks
     attributes:
