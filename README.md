@@ -15,7 +15,7 @@ See GitHub's documentation on [default community health files](https://docs.gith
 | Path | Purpose |
 | --- | --- |
 | `profile/README.md` | Public organization profile content |
-| `CODE_OF_CONDUCT.md` | Default contributor conduct policy |
+| `CODE_OF_CONDUCT.md` | Pointer to the Code of Conduct on the Macro Evidence website |
 | `CONTRIBUTING.md` | Default contribution guidelines |
 | `SECURITY.md` | Default vulnerability-reporting policy |
 | `PULL_REQUEST_TEMPLATE.md` | Default pull request template |

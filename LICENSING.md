@@ -11,7 +11,7 @@ Content that the table does not list is under CC BY-SA 4.0. A file-specific noti
 
 ## Third-party material
 
-Third-party material keeps its own license. The Code of Conduct is adapted from Contributor Covenant 3.0, which is licensed under CC BY-SA 4.0. The attribution is in the file.
+Third-party material keeps its own license. The Code of Conduct is adapted from Contributor Covenant 3.0, which is licensed under CC BY-SA 4.0. The attribution is on the [Code of Conduct](https://macro-evidence.com/code-of-conduct) page of the Macro Evidence website.
 
 ## Private records and rights
 
